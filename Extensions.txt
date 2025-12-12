@@ -53,4 +53,4 @@ install them by running: "Get-Content (filename).txt | ForEach-Object { code --i
 Install powershell yaml extension as well: "Install-Module powershell-yaml"
 
 git config --global user.name "Your Name"
-git config --global user.email "your_email@minitab.com"
+git config --global user.email "your_email@email.com"
